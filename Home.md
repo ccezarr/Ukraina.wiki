@@ -8,4 +8,4 @@ Legalny pobyt w Polsce | Легальне перебування на терит
 Można uzyskać jednorazową pomoc finansową w wysokości 300 zł na pokrycie najbardziej niezbednych kosztow | Ви можете отримати одноразову матеріальну допомогу в розмірі 300 злотих на покриття найневідкладніших витрат | [https://www.gov.pl/web/ua](https://www.gov.pl/web/ua)
 Całodobowa infolinia dla ofiar uchodźców z Ukrainy w języku ukraińskim | Цілодобова лінія допомоги потерпілим для біженців з України українською мовою | +48 222 309 900 
 
-Aktualizowano / Оновлено 18/03/2022
+Aktualizowano / Оновлено 18/03/2022 (*)
